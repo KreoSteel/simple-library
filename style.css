@@ -113,6 +113,11 @@ dialog button {
     gap: 1em;
 }
 
+.book-buttons {
+    display: grid;
+    gap: 8px;
+}
+
 li {
     transition: translate 0.3s ease-in-out;
     box-shadow: #35353567 1px 1px 10px 1px;
@@ -124,10 +129,8 @@ li {
     background: #353535;
     border-radius: 6px;
     padding: 0em 1em;
-    button {
-        height: fit-content;
-    }
 }
+
 
 li:hover {
     transition: translate 0.5s ease-in-out;

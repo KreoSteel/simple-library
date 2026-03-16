@@ -37,6 +37,7 @@ function renderBooks() {
       const bookId = element.id;
       const li = document.createElement("li");
       const span = document.createElement("span");
+      const div = document.createElement("div");
       const deleteBtn = document.createElement("button");
       const changeRead = document.createElement("button");
       deleteBtn.innerText = "Delete"
@@ -52,7 +53,9 @@ function renderBooks() {
       <h3>${element.author}</h3>
       <p>${element.pages} pages</p>
       <p>Read: ${element.read ? "Yes" : "No"}</p>`;
-      li.append(span, deleteBtn, changeRead);
+      div.classList.add("book-buttons")
+      div.append(deleteBtn, changeRead);
+      li.append(span, div);
       li.classList.add("book-card");
       booksList.append(li);
    }

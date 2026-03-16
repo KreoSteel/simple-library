@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap');
+
+* {
+    box-sizing: border-box;
+    color: #e2e2e2;
+    font-family: "Arimo";
+}
+
+button:hover {
+    transition: box-shadow 0.3s ease-in-out;
+    box-shadow: #858687 0px 0px 6px 1px;
+    cursor: pointer;
+}
+
+button {
+    color: black;
+    background: #fff;
+    border-radius: 4px;
+    padding: 6px 10px;
+    border: none;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    background: #353535;
+}
+
+header {
+    box-shadow: #284B63 1px 1px 12px 2px;
+    background: #284B63;
+    padding: 0px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+input {
+    background: #cfcfcf;
+}
+
+dialog {
+    background: #858687;
+    border: none;
+    border-radius: 6px;
+    padding: 1rem;
+    min-width: 500px;
+}
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.45); 
+    backdrop-filter: blur(2px);
+}
+  
+
+dialog .form-input-group label,
+dialog .form-checkbox label {
+    font-size: 0.95rem;
+    margin-bottom: 2px;
+}
+
+.form-input-group input {
+    color: #202020;
+    border: 1px solid #737373;
+    border-radius: 4px;
+    padding: 6px 8px;
+    outline: none;
+}
+
+.form-input-group input:focus {
+    border-color: #284B63;
+}
+
+.form-input-group input::placeholder {
+    color: #62666b;
+}
+
+dialog input[type="checkbox"] {
+    accent-color: #284B63;
+    width: 15px;
+    height: 15px;
+}
+
+.form-input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding-bottom: 1em;
+}
+
+.form-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-bottom: 10px;
+}
+
+dialog button {
+    margin-right: 4px;
+}
+
+.list-wrapper {
+    max-width: 60%;
+    border-radius: 8px;
+    margin: auto;
+    background: #85868743;
+}
+
+#books-list {
+    padding: 2em 2em;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1em;
+}
+
+li {
+    transition: translate 0.3s ease-in-out;
+    box-shadow: #35353567 1px 1px 10px 1px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 6px;
+    list-style: none;
+    background: #353535;
+    border-radius: 6px;
+    padding: 0em 1em;
+    button {
+        height: fit-content;
+    }
+}
+
+li:hover {
+    transition: translate 0.5s ease-in-out;
+    translate: 0 -10px;
+}

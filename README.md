@@ -13,7 +13,7 @@ A simple library app built for **The Odin Project** JavaScript course.
 
 - HTML
 - CSS
-- JavaScript (constructor functions + prototype methods)
+- JavaScript (constructor functions + prototype methods, currently is used class, static and setter)
 
 ## Project Goal
 
@@ -22,6 +22,7 @@ Practice working with:
 - Objects and arrays
 - Constructor functions
 - Prototype methods
+- Classes, static, setter
 - DOM rendering and event handling
 
 ## Odin Project
